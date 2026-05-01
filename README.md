@@ -1,1 +1,1 @@
-# campus-event-management-system
+# campus_event_system
